@@ -7,7 +7,7 @@
 [![Architecture](https://img.shields.io/badge/Architecture-Edge_Native-purple.svg)](https://github.com/LuxiTech/LuxiChat)
 [![Hardware](https://img.shields.io/badge/Optimized%20for-NPU%20(CPU/GPU_Optimizing)-orange.svg)](https://github.com/LuxiTech/LuxiChat)
 
-**LUXI CHAT** 是一款专注于流畅度与数据安全的离线 AI 对话应用。我们不仅仅是将大模型搬到了手机上，更是基于自主研发的端侧大模型（**LuxiLLM**），进行了一次深入的工程实践与探索。
+**LUXI CHAT** 是一款专注于推理速度与数据安全的离线 AI 对话应用。我们不仅仅是将大模型搬到了手机上，更是基于自主研发的端侧大模型（**LuxiLLM**），进行了一次深入的工程实践与探索。
 
 我们深知，优秀的端侧 AI 应该自然地融入移动场景，而非增加设备的运行负担。为此，LUXI CHAT 围绕真实的用户体验痛点，重点打磨与推进了以下核心方向：
 
@@ -62,7 +62,6 @@
 传统的 Transformer 架构在移动端部署时往往面临内存与算力的双重挑战。LuxiLLM 从底层逻辑出发，尝试给出更高效的解答。
 
 ### 1. 深入的端侧原生架构 (Edge-Native Architecture)
-我们将内存效率与执行速度作为架构设计的核心考量：
 * **更优的内存管理 (Optimized Memory Footprint)**：引入定制化的状态管理与动态 KV Cache 机制。这使得模型在处理长文本时，内存增长曲线极为平缓，极大提升了对小内存设备的友好度。
 * **更高的计算密度**：在 1.7B 的轻量级参数规模下，通过架构优化实现了较高的计算密度，以更合理的算力开销达成优秀的文本理解与生成能力。
 

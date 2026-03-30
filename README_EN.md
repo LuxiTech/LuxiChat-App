@@ -7,7 +7,7 @@
 [![Architecture](https://img.shields.io/badge/Architecture-Edge_Native-purple.svg)](https://github.com/LuxiTech/LuxiChat)
 [![Hardware](https://img.shields.io/badge/Optimized%20for-NPU%20(CPU/GPU_Optimizing)-orange.svg)](https://github.com/LuxiTech/LuxiChat)
 
-**LUXI CHAT** is an offline AI conversation app focused on fluency and data security. More than just running a large model on a phone, it is a deep engineering exploration built on our self-developed on-device model (**LuxiLLM**).
+**LUXI CHAT** is an offline AI conversation app focused on inference speed and data security. More than just running a large model on a phone, it is a deep engineering exploration built on our self-developed on-device model (**LuxiLLM**).
 
 We believe great on-device AI should blend naturally into mobile scenarios without adding burden to the device. LUXI CHAT addresses real user experience pain points with the following core pillars:
 
@@ -62,7 +62,6 @@ Decode: <b>32.92 tokens</b>/s
 Traditional Transformer architectures face dual challenges of memory and compute when deployed on mobile. LuxiLLM addresses this from the ground up with a more efficient approach.
 
 ### 1. Edge-Native Architecture
-Memory efficiency and execution speed are core design considerations:
 * **Optimized Memory Footprint**: Custom state management and dynamic KV Cache mechanisms ensure an extremely flat memory growth curve during long-context processing, greatly improving compatibility with low-memory devices.
 * **Higher Compute Density**: At the lightweight 1.7B parameter scale, architectural optimizations achieve high compute density, delivering strong text understanding and generation with reasonable compute overhead.
 
