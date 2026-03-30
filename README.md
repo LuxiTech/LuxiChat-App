@@ -122,7 +122,7 @@
 
 ### 2. 下载与安装
 
-进入 [Releases 页面](https://github.com/LuxiTech/LuxiChat/releases) 下载以下核心文件：
+进入 [Releases 页面](https://gitee.com/rogerxluxi/luxi-chat-app/releases/tag/v1.0) 下载以下核心文件：
 1. **App 安装包**：`Luxi_Chat_v1.0.apk` (LUXI CHAT 客户端)
 
 

@@ -128,7 +128,7 @@ While reducing resource consumption and boosting speed, the model maintains stro
 
 ### 2. Download & Install
 
-Go to the [Releases page](https://github.com/LuxiTech/LuxiChat/releases) to download:
+Go to the [Releases page](https://gitee.com/rogerxluxi/luxi-chat-app/releases/tag/v1.0) to download:
 1. **App installer**: `Luxi_Chat_v1.0.apk` (LUXI CHAT client)
 
 
