@@ -1,0 +1,18 @@
+# APK files (distribute via GitHub Releases)
+*.apk
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Video source files
+*.qt
+*.mp4
+
+# Claude Code
+.claude/
