@@ -2,10 +2,10 @@
 
 # 📱 LUXI CHAT: 探索端侧原生大模型的高效体验
 
-[![Release](https://img.shields.io/badge/Release-v1.0.0-blue.svg)](https://github.com/LuxiTech/LuxiChat/releases)
-[![Platform](https://img.shields.io/badge/Platform-Android_12.0+-green.svg)](https://github.com/LuxiTech/LuxiChat)
-[![Architecture](https://img.shields.io/badge/Architecture-Edge_Native-purple.svg)](https://github.com/LuxiTech/LuxiChat)
-[![Hardware](https://img.shields.io/badge/Optimized%20for-NPU%20(CPU/GPU_Optimizing)-orange.svg)](https://github.com/LuxiTech/LuxiChat)
+[![Release](https://img.shields.io/badge/Release-v1.0.0-blue.svg)](https://github.com/LuxiTech/LuxiChat-App/releases)
+[![Platform](https://img.shields.io/badge/Platform-Android_12.0+-green.svg)](https://github.com/LuxiTech/LuxiChat-App)
+[![Architecture](https://img.shields.io/badge/Architecture-Edge_Native-purple.svg)](https://github.com/LuxiTech/LuxiChat-App)
+[![Hardware](https://img.shields.io/badge/Optimized%20for-NPU%20(CPU/GPU_Optimizing)-orange.svg)](https://github.com/LuxiTech/LuxiChat-App)
 
 **LUXI CHAT** 是一款专注于推理速度与数据安全的离线 AI 对话应用。我们不仅仅是将大模型搬到了手机上，更是基于自主研发的端侧大模型（**LuxiLLM**），进行了一次深入的工程实践与探索。
 
@@ -121,7 +121,7 @@
 
 ### 2. 下载与安装
 
-进入 [Releases 页面](https://gitee.com/rogerxluxi/luxi-chat-app/releases/tag/v1.0) 下载以下核心文件：
+进入 [Releases 页面](https://github.com/LuxiTech/LuxiChat-App/releases/tag/v1.0) 下载以下核心文件：
 1. **App 安装包**：`Luxi_Chat_v1.0.apk` (LUXI CHAT 客户端)
 
 

@@ -2,10 +2,10 @@
 
 # 📱 LUXI CHAT: Efficient On-Device Native LLM Experience
 
-[![Release](https://img.shields.io/badge/Release-v1.0.0-blue.svg)](https://github.com/LuxiTech/LuxiChat/releases)
-[![Platform](https://img.shields.io/badge/Platform-Android_12.0+-green.svg)](https://github.com/LuxiTech/LuxiChat)
-[![Architecture](https://img.shields.io/badge/Architecture-Edge_Native-purple.svg)](https://github.com/LuxiTech/LuxiChat)
-[![Hardware](https://img.shields.io/badge/Optimized%20for-NPU%20(CPU/GPU_Optimizing)-orange.svg)](https://github.com/LuxiTech/LuxiChat)
+[![Release](https://img.shields.io/badge/Release-v1.0.0-blue.svg)](https://github.com/LuxiTech/LuxiChat-App/releases)
+[![Platform](https://img.shields.io/badge/Platform-Android_12.0+-green.svg)](https://github.com/LuxiTech/LuxiChat-App)
+[![Architecture](https://img.shields.io/badge/Architecture-Edge_Native-purple.svg)](https://github.com/LuxiTech/LuxiChat-App)
+[![Hardware](https://img.shields.io/badge/Optimized%20for-NPU%20(CPU/GPU_Optimizing)-orange.svg)](https://github.com/LuxiTech/LuxiChat-App)
 
 **LUXI CHAT** is an offline AI conversation app focused on inference speed and data security. More than just running a large model on a phone, it is a deep engineering exploration built on our self-developed on-device model (**LuxiLLM**).
 
@@ -127,7 +127,7 @@ While reducing resource consumption and boosting speed, the model maintains stro
 
 ### 2. Download & Install
 
-Go to the [Releases page](https://gitee.com/rogerxluxi/luxi-chat-app/releases/tag/v1.0) to download:
+Go to the [Releases page](https://github.com/LuxiTech/LuxiChat-App/releases/tag/v1.0) to download:
 1. **App installer**: `Luxi_Chat_v1.0.apk` (LUXI CHAT client)
 
 
